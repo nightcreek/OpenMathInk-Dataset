@@ -1,3 +1,25 @@
 # macOS
 .DS_Store
 __MACOSX/
+
+# SwiftPM
+.build/
+.swiftpm/
+
+# Xcode
+DerivedData/
+*.xcuserstate
+*.xcscmblueprint
+xcuserdata/
+**/xcuserdata/
+
+# IDE
+.vscode/
+.idea/
+
+# Environment / local config
+.env
+*.env
+
+# Logs
+*.log
